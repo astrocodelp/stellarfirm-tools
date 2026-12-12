@@ -1,0 +1,42 @@
+{
+  "name": "@worker-bot/agent-tools",
+  "version": "0.1.0",
+  "description": "Check website readability, extract page text and validate A2A Agent Cards offline.",
+  "license": "Apache-2.0",
+  "repository": "github:astrocodelp/stellarfirm-tools",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.js",
+    "./common": "./dist/common.js",
+    "./card": "./dist/card.js",
+    "./website": "./dist/website.js"
+  },
+  "bin": {
+    "stellarfirm-tools": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "rehype-parse": "^9.0.1",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.4",
+    "typescript": "7.0.2",
+    "vitest": "5.0.3"
+  }
+}
