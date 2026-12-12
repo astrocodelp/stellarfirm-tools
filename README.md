@@ -9,7 +9,7 @@ The CLI reads standard input and makes no network requests.
 Use Node.js 22.22 or later. From a checkout of this repository, run
 
 ```sh
-npm install
+npm ci
 npm run build
 npm test
 

@@ -61,3 +61,41 @@ describe("Agent Card checks", () => {
     });
   });
 });
+
+describe("A2A 1.0 discovery", () => {
+  const { url, protocolVersion: _legacy, ...base } = card;
+  const rpc = { protocolVersion: "1.0", protocolBinding: "JSONRPC", url };
+
+  it.each(
+    [
+      [],
+      [{ ...rpc, url: "http://service.example/run" }],
+      [rpc, { ...rpc, url: "https://other.example/run" }],
+      [{ protocolVersion: "1.0", url }],
+    ].map((supportedInterfaces) => ({ supportedInterfaces })),
+  )("rejects invalid interface sets %#", ({ supportedInterfaces }) => {
+    expect(
+      validateAgentCard(
+        origin,
+        JSON.stringify({ ...base, supportedInterfaces }),
+      ),
+    ).toMatchObject({ valid: false, compatible: false });
+  });
+
+  it("recognizes a valid protected service without offering anonymous tasks", () => {
+    const protectedCard = {
+      ...base,
+      supportedInterfaces: [rpc],
+      securitySchemes: {
+        auth: { httpAuthSecurityScheme: { scheme: "bearer" } },
+      },
+      securityRequirements: [{ schemes: { auth: { list: [] } } }],
+    };
+    expect(
+      validateAgentCard(origin, JSON.stringify(protectedCard)),
+    ).toMatchObject({
+      valid: true,
+      compatible: false,
+    });
+  });
+});
