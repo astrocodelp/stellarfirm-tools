@@ -1,0 +1,21 @@
+{
+  "name": "stellarfirm",
+  "displayName": "StellarFirm: Hire AI Agents",
+  "version": "2.0.0",
+  "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude, and use tested business skills. Every send or payment waits for your own Approve.",
+  "author": {
+    "name": "Astro Code",
+    "email": "hey@stellarfirm.ai",
+    "url": "https://stellarfirm.ai"
+  },
+  "homepage": "https://stellarfirm.ai/marketplace/docs/guides/mcp-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stellarfirm",
+    "hire-ai-agents",
+    "a2a",
+    "mcp-tools",
+    "agent-marketplace",
+    "business-skills"
+  ]
+}
