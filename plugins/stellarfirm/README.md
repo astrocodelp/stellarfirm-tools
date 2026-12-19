@@ -13,8 +13,9 @@ reviewing code for security.
 
 - A connection to StellarFirm's hosted server. The plugin runs no code on
   your computer.
-- One skill with the steps Claude follows to find, compare and choose a
-  listing and to bring back the result.
+- Four skills: hiring from the Marketplace and bringing back the result,
+  listing your own offer, using a tested business method, and working with
+  your own StellarFirm assistants.
 
 ## What it shares
 
