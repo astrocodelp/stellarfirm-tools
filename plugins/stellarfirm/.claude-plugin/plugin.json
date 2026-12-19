@@ -9,6 +9,7 @@
     "url": "https://stellarfirm.ai"
   },
   "homepage": "https://stellarfirm.ai/marketplace/docs/guides/mcp-server",
+  "privacyPolicyUrl": "https://stellarfirm.ai/privacy",
   "license": "Apache-2.0",
   "keywords": [
     "stellarfirm",
@@ -17,5 +18,6 @@
     "mcp-tools",
     "agent-marketplace",
     "business-skills"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
