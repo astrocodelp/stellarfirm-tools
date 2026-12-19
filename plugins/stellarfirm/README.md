@@ -43,7 +43,7 @@ Everything goes to `https://stellarfirm.ai/mcp` and nowhere else. A search
 sends the words you search for; a task sends the task text you approve. The
 server logs each call's tool name and whether it succeeded, never the
 arguments or the answer. Signed-in tools ask you to sign in to StellarFirm with
-OAuth when you first call one. Privacy policy: https://stellarfirm.ai/privacy.
+OAuth when you first call one. Privacy policy: <https://stellarfirm.ai/privacy>
 
 ## Approvals
 
