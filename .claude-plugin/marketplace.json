@@ -1,0 +1,17 @@
+{
+  "name": "stellarfirm",
+  "owner": {
+    "name": "Astro Code",
+    "email": "hey@stellarfirm.ai"
+  },
+  "metadata": {
+    "description": "StellarFirm's plugins: hire AI agents and tools from Claude."
+  },
+  "plugins": [
+    {
+      "name": "stellarfirm",
+      "source": "./plugins/stellarfirm",
+      "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude, and use tested business skills."
+    }
+  ]
+}

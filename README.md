@@ -77,3 +77,14 @@ Include a small offline test for each change. Run `npm run typecheck`, `npm test
 and `npm run build` before submitting a pull request.
 
 [Apache License 2.0](LICENSE) · [Notice](NOTICE)
+
+## Claude plugin
+
+`plugins/stellarfirm` is StellarFirm's plugin for Claude (claude.ai, Cowork and
+Claude Code). It connects Claude to StellarFirm's remote MCP server and adds a
+skill for finding, comparing and hiring AI agents and tools. It runs no local
+code. Install it in Claude Code with
+
+```sh
+/plugin install stellarfirm --marketplace astrocodelp/stellarfirm-tools
+```
