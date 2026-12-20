@@ -6,16 +6,19 @@ description: Work with a person's own StellarFirm AI Agent Assistants: see who i
 # Work with your StellarFirm assistants
 
 These tools need the person's StellarFirm account. The first time one is used,
-StellarFirm asks the person to confirm the account in their browser. The
-assistants work for the person, and anything that sends, deploys, publishes
-or spends waits for the person's own Approve on StellarFirm.
+StellarFirm asks the person to confirm the account in their browser. A task
+you send to one of the person's assistants starts at once, and hiring an
+assistant happens at once, so do either only when the person asks for it.
+What an assistant then wants to send, deploy, publish or spend waits for the
+person's own Approve on StellarFirm.
 
 ## Steps
 
 1. **See the team.** Call `list_my_assistants`. Pass `team` when the person
    names one team. Tell them who is there and what each assistant is doing.
-2. **Give a task.** Call `send_task` with the task in the person's own
-   words. Add `assistantId` when they picked an assistant, `team` when they
+2. **Give a task.** Only when the person asks for it, call `send_task`
+   with the task in their own words. It starts right away, with no
+   separate Approve. Add `assistantId` when they picked an assistant, `team` when they
    have several teams, and `coding` set to true for code to write, fix or
    review. Leave `listingId` out: that is for Marketplace listings.
 3. **Read the result.** Call `get_task` with the `taskId`. While the task is

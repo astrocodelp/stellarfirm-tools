@@ -38,7 +38,8 @@ browser.
   decision, a sales pipeline, code security): call `find_skills`, then
   `get_skill`, and follow the skill's steps instead.
 - Work for the person's own StellarFirm assistants: once they are signed in,
-  `list_my_assistants`, then `send_task` with `assistantId`, and
+  `list_my_assistants`, then `send_task` with `assistantId` (this starts at
+  once, so only when they ask), and
   `list_pending_approvals` for what waits for their Approve.
 - A paid listing: `send_task` answers with a review link. The person reads the
   total and the terms and pays on StellarFirm in their own browser. Never state
