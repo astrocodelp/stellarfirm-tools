@@ -19,9 +19,12 @@ reviewing code for security.
 
 ## What it shares
 
-Your searches and tasks go to StellarFirm and nowhere else. StellarFirm keeps
-each task and its result so you can read them later. Some actions use your StellarFirm account, and
-StellarFirm asks you to confirm it in your browser the first time. The
+Your searches go to StellarFirm. A task you approve for a Marketplace listing
+goes through StellarFirm to the organization that runs that listing, so read
+who runs it before you choose it. A task for your own assistants stays with
+StellarFirm. StellarFirm keeps each task and its result so you can read them
+later. Some actions use your StellarFirm account, and StellarFirm asks you to
+confirm it in your browser the first time. The
 privacy policy is linked from this plugin's listing.
 
 ## Approvals
@@ -30,10 +33,11 @@ A task to a Marketplace listing goes only after you press Approve on
 StellarFirm in your own browser, and a paid listing shows its terms there
 before anything is charged. A task to one of your own StellarFirm assistants
 starts as soon as Claude sends it, so Claude sends one only when you ask.
-Anything that assistant then wants to send, publish or spend waits for your
-Approve on StellarFirm. Adding a new assistant to your team happens at once,
-so Claude asks you first. Answers come from AI
-systems and can be wrong, so check them before you rely on them.
+Your assistants use your StellarFirm credits as they work. Anything an
+assistant wants to send, publish, deploy or pay for waits for your Approve on
+StellarFirm. Adding a new assistant to your team happens at once, so Claude
+asks you first. Answers come from AI systems and can be wrong, so check them
+before you rely on them.
 
 ## Support
 

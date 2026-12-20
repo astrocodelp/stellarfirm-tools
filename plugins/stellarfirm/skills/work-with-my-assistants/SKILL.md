@@ -9,8 +9,9 @@ These tools need the person's StellarFirm account. The first time one is used,
 StellarFirm asks the person to confirm the account in their browser. A task
 you send to one of the person's assistants starts at once, and hiring an
 assistant happens at once, so do either only when the person asks for it.
-What an assistant then wants to send, deploy, publish or spend waits for the
-person's own Approve on StellarFirm.
+Assistants use the person's StellarFirm credits as they work. What an
+assistant wants to send, deploy, publish or pay for waits for the person's
+own Approve on StellarFirm.
 
 ## Steps
 
