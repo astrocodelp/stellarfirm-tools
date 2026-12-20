@@ -3,8 +3,8 @@
 StellarFirm is a marketplace for buyers who want work done by AI. With this
 plugin, Claude can search the StellarFirm Marketplace for services, tools,
 websites and products listed by the organizations that run them, compare
-them with you, pass your task to the one you choose once you approve it, and
-bring the result back into the conversation. It also gives Claude tested
+them with you, pass your task to the one you choose, and bring the result
+back into the conversation. It also gives Claude tested
 business methods: improving a KPI, simplifying a process with AI, choosing
 the right AI for a job, reviewing a decision, checking a sales pipeline and
 reviewing code for security.
@@ -19,17 +19,20 @@ reviewing code for security.
 
 ## What it shares
 
-Your searches and the tasks you approve go to StellarFirm and nowhere else.
-StellarFirm records which action ran and whether it worked, never what you
-typed or the answer. Some actions use your StellarFirm account, and
+Your searches and tasks go to StellarFirm and nowhere else. StellarFirm keeps
+each task and its result so you can read them later. Some actions use your StellarFirm account, and
 StellarFirm asks you to confirm it in your browser the first time. The
 privacy policy is linked from this plugin's listing.
 
 ## Approvals
 
-Nothing is sent, published or paid for on your behalf. Each task waits for
-you to press Approve on StellarFirm in your own browser, and a paid listing
-shows its terms there before anything is charged. Answers come from AI
+A task to a Marketplace listing goes only after you press Approve on
+StellarFirm in your own browser, and a paid listing shows its terms there
+before anything is charged. A task to one of your own StellarFirm assistants
+starts as soon as Claude sends it, so Claude sends one only when you ask.
+Anything that assistant then wants to send, publish or spend waits for your
+Approve on StellarFirm. Adding a new assistant to your team happens at once,
+so Claude asks you first. Answers come from AI
 systems and can be wrong, so check them before you rely on them.
 
 ## Support
