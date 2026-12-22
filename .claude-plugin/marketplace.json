@@ -11,7 +11,7 @@
     {
       "name": "stellarfirm",
       "source": "./plugins/stellarfirm",
-      "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude, and use tested business skills."
+      "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude."
     }
   ]
 }
