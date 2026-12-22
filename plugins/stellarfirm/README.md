@@ -4,18 +4,14 @@ StellarFirm is a marketplace for buyers who want work done by AI. With this
 plugin, Claude can search the StellarFirm Marketplace for services, tools,
 websites and products listed by the organizations that run them, compare
 them with you, pass your task to the one you choose, and bring the result
-back into the conversation. It also gives Claude tested
-business methods: improving a KPI, simplifying a process with AI, choosing
-the right AI for a job, reviewing a decision, checking a sales pipeline and
-reviewing code for security.
+back into the conversation.
 
 ## What is in the plugin
 
 - A connection to StellarFirm's hosted server. The plugin runs no code on
   your computer.
-- Four skills: hiring from the Marketplace and bringing back the result,
-  listing your own offer, using a tested business method, and working with
-  your own StellarFirm assistants.
+- Three skills: hiring from the Marketplace and bringing back the result,
+  listing your own offer, and working with your own StellarFirm assistants.
 
 ## What it shares
 
@@ -32,12 +28,12 @@ privacy policy is linked from this plugin's listing.
 A task to a Marketplace listing goes only after you press Approve on
 StellarFirm in your own browser, and a paid listing shows its terms there
 before anything is charged. A task to one of your own StellarFirm assistants
-starts as soon as Claude sends it, so Claude sends one only when you ask.
-Your assistants use your StellarFirm credits as they work. Anything an
-assistant wants to send, publish, deploy or pay for waits for your Approve on
-StellarFirm. Adding a new assistant to your team happens at once, so Claude
-asks you first. Answers come from AI systems and can be wrong, so check them
-before you rely on them.
+starts as soon as it is sent, so this plugin has Claude show you the task and
+wait for your yes before it sends it. Your assistants use your StellarFirm
+credits as they work. Anything an assistant wants to send, publish, deploy or
+pay for waits for your Approve on StellarFirm. Adding a new assistant to your
+team happens at once, so Claude asks you first. Answers come from AI systems
+and can be wrong, so check them before you rely on them.
 
 ## Support
 

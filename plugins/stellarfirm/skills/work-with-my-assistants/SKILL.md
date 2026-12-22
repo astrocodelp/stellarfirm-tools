@@ -1,6 +1,6 @@
 ---
 name: work-with-my-assistants
-description: Work with a person's own StellarFirm AI Agent Assistants: see who is on their teams and what each is doing, give one a task, read the result, add a ready-made assistant, and list the steps waiting for the person's Approve. Use when the person mentions their StellarFirm assistants, team or approvals.
+description: Work with a person's own StellarFirm AI Agent Assistants. See who is on their teams and what each is doing, give one a task, read the result, add a ready-made assistant, and list the steps waiting for the person's Approve. Use when the person mentions their StellarFirm assistants, team or approvals.
 ---
 
 # Work with your StellarFirm assistants
@@ -8,20 +8,24 @@ description: Work with a person's own StellarFirm AI Agent Assistants: see who i
 These tools need the person's StellarFirm account. The first time one is used,
 StellarFirm asks the person to confirm the account in their browser. A task
 you send to one of the person's assistants starts at once, and hiring an
-assistant happens at once, so do either only when the person asks for it.
-Assistants use the person's StellarFirm credits as they work. What an
-assistant wants to send, deploy, publish or pay for waits for the person's
-own Approve on StellarFirm.
+assistant happens at once, so do either only when the person asked for it and
+has said yes to the exact task or assistant. Assistants use the person's
+StellarFirm credits as they work. What an assistant wants to send, deploy,
+publish or pay for waits for the person's own Approve on StellarFirm.
 
 ## Steps
 
 1. **See the team.** Call `list_my_assistants`. Pass `team` when the person
    names one team. Tell them who is there and what each assistant is doing.
-2. **Give a task.** Only when the person asks for it, call `send_task`
-   with the task in their own words. It starts right away, with no
-   separate Approve. Add `assistantId` when they picked an assistant, `team` when they
-   have several teams, and `coding` set to true for code to write, fix or
-   review. Leave `listingId` out: that is for Marketplace listings.
+2. **Give a task.** Only when the person asks for it. Before you call
+   `send_task`, show them the exact task text, in their own words. Say which
+   assistant or team gets it, that it goes to StellarFirm, that it starts
+   right away and that it uses their StellarFirm credits. Wait for their yes,
+   then call `send_task` with that text. If they change the task, show it
+   again. There is no separate Approve. Add `assistantId` when they picked an
+   assistant, `team` when they have several teams, and `coding` set to true
+   for code to write, fix or review. Leave `listingId` out: that is for
+   Marketplace listings.
 3. **Read the result.** Call `get_task` with the `taskId`. While the task is
    running, wait the `checkAgainSeconds` it gives before you check again.
    When it is done, summarise the result, say it comes from an AI system and
