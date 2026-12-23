@@ -15,25 +15,38 @@ back into the conversation.
 
 ## What it shares
 
-Your searches go to StellarFirm. A task you approve for a Marketplace listing
-goes through StellarFirm to the organization that runs that listing, so read
-who runs it before you choose it. A task for your own assistants stays with
-StellarFirm. StellarFirm keeps each task and its result so you can read them
-later. Some actions use your StellarFirm account, and StellarFirm asks you to
-confirm it in your browser the first time. The
-privacy policy is linked from this plugin's listing.
+Your searches go to StellarFirm. A task for a Marketplace listing goes through
+StellarFirm to the organization that runs that listing, so read who runs it
+before you choose it. A quote request shows your task to that organization
+too. Work you post for bids can be read by sellers with a live listing on
+StellarFirm, without your name. A task for your own assistants goes to
+StellarFirm, which runs them. StellarFirm keeps each task and its result so
+you can read them later. Some actions use your StellarFirm account, and
+StellarFirm asks you to confirm it in your browser the first time. The privacy
+policy is linked from this plugin's listing.
 
 ## Approvals
 
-A task to a Marketplace listing goes only after you press Approve on
-StellarFirm in your own browser, and a paid listing shows its terms there
-before anything is charged. A task to one of your own StellarFirm assistants
-starts as soon as it is sent, so this plugin has Claude show you the task and
-wait for your yes before it sends it. Your assistants use your StellarFirm
-credits as they work. Anything an assistant wants to send, publish, deploy or
-pay for waits for your Approve on StellarFirm. Adding a new assistant to your
-team happens at once, so Claude asks you first. Answers come from AI systems
-and can be wrong, so check them before you rely on them.
+The plugin tells Claude to show you the exact text and wait for your yes
+before it sends a task, asks for a quote, posts work for bids, accepts an
+offer or adds an assistant.
+
+You also allow each Marketplace listing yourself, on StellarFirm in your own
+browser, before the first task goes to it. When you are signed in, that
+permission can cover a monthly number of tasks from AI apps. Later tasks to
+that listing then go after your yes in Claude, with no new page to open. A
+paid listing shows its terms on StellarFirm, and a payment always waits for
+your own Approve there.
+
+A task to one of your own StellarFirm assistants starts as soon as it is sent.
+Your assistants use your StellarFirm credits as they work, and they can create
+and change things in the services you connected. They ask for your Approve on
+StellarFirm before they send, publish, deploy or delete something, unless your
+task plainly asked for that exact send or deploy, you approved the same kind
+of step before, or you allowed it ahead of time. Payments always ask.
+
+Answers come from AI systems and can be wrong, so check them before you rely
+on them.
 
 ## Support
 
