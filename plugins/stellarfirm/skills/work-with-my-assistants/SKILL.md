@@ -9,12 +9,12 @@ These tools need the person's StellarFirm account. The first time one is used,
 StellarFirm asks the person to confirm the account in their browser. A task
 you send to one of the person's assistants starts at once, and hiring an
 assistant happens at once, so do either only when the person asked for it and
-has said yes to the exact task or assistant. Assistants use the person's
-StellarFirm credits as they work. An assistant asks for the person's Approve
-on StellarFirm before it sends, publishes, deploys or deletes something,
-unless the task plainly asked for that exact send or deploy, the person
-approved the same kind of step before, or they allowed it ahead of time.
-Payments always ask.
+has said yes to the exact task or assistant. Assistants use StellarFirm
+credits as they work, and they can create and change things in the services
+the person connected. An assistant asks for an Approve on StellarFirm before
+it sends, publishes, deploys or deletes something, unless the person approved
+the same kind of step for that assistant before. Payments always wait for an
+Approve.
 
 ## Steps
 
@@ -23,20 +23,20 @@ Payments always ask.
 2. **Give a task.** Only when the person asks for it. Before you call
    `send_task`, show them the exact task text, in their own words. Say which
    assistant or team gets it, that it goes to StellarFirm, that it starts
-   right away and that it uses their StellarFirm credits. If the task asks to
-   send, publish or deploy something, say that this can happen without another
-   Approve. Wait for their yes, then call `send_task` with that text. If they
-   change the task, show it again. There is no separate Approve. Add
-   `assistantId` when they picked an assistant, `team` when they have several
-   teams, and `coding` set to true for code to write, fix or review. Leave
-   `listingId` out: that is for Marketplace listings.
+   right away and that it uses StellarFirm credits. Wait for their yes, then
+   call `send_task` with that text. If they change the task, show it again.
+   Starting the task needs no Approve on StellarFirm. Add `assistantId` when
+   they picked an assistant, `team` when they have several teams, and `coding`
+   set to true for code to write, fix or review. Leave `listingId` out: that
+   is for Marketplace listings.
 3. **Read the result.** Call `get_task` with the `taskId`. While the task is
    running, wait the `checkAgainSeconds` it gives before you check again.
    When it is done, summarise the result, say it comes from an AI system and
    can be wrong, and ask the person to check it.
-4. **Approvals.** Call `list_pending_approvals` to show what is waiting.
-   Give the person each link. They approve or reject on StellarFirm
-   themselves. You cannot do either.
+4. **Approvals.** Call `list_pending_approvals` to show what is waiting. Give
+   the person each link. They approve or reject on StellarFirm themselves, or
+   the owner or an administrator does in a shared workspace. You cannot do
+   either.
 5. **Add an assistant.** Only when the person asks for a new ready-made
    assistant and you have its id: confirm with them first, then call
    `hire_assistant` with `templateId` and, if they want, `team`. Tell them it
