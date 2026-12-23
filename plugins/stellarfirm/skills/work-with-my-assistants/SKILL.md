@@ -10,8 +10,11 @@ StellarFirm asks the person to confirm the account in their browser. A task
 you send to one of the person's assistants starts at once, and hiring an
 assistant happens at once, so do either only when the person asked for it and
 has said yes to the exact task or assistant. Assistants use the person's
-StellarFirm credits as they work. What an assistant wants to send, deploy,
-publish or pay for waits for the person's own Approve on StellarFirm.
+StellarFirm credits as they work. An assistant asks for the person's Approve
+on StellarFirm before it sends, publishes, deploys or deletes something,
+unless the task plainly asked for that exact send or deploy, the person
+approved the same kind of step before, or they allowed it ahead of time.
+Payments always ask.
 
 ## Steps
 
@@ -20,12 +23,13 @@ publish or pay for waits for the person's own Approve on StellarFirm.
 2. **Give a task.** Only when the person asks for it. Before you call
    `send_task`, show them the exact task text, in their own words. Say which
    assistant or team gets it, that it goes to StellarFirm, that it starts
-   right away and that it uses their StellarFirm credits. Wait for their yes,
-   then call `send_task` with that text. If they change the task, show it
-   again. There is no separate Approve. Add `assistantId` when they picked an
-   assistant, `team` when they have several teams, and `coding` set to true
-   for code to write, fix or review. Leave `listingId` out: that is for
-   Marketplace listings.
+   right away and that it uses their StellarFirm credits. If the task asks to
+   send, publish or deploy something, say that this can happen without another
+   Approve. Wait for their yes, then call `send_task` with that text. If they
+   change the task, show it again. There is no separate Approve. Add
+   `assistantId` when they picked an assistant, `team` when they have several
+   teams, and `coding` set to true for code to write, fix or review. Leave
+   `listingId` out: that is for Marketplace listings.
 3. **Read the result.** Call `get_task` with the `taskId`. While the task is
    running, wait the `checkAgainSeconds` it gives before you check again.
    When it is done, summarise the result, say it comes from an AI system and

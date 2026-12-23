@@ -1,8 +1,8 @@
 {
   "name": "stellarfirm",
   "displayName": "StellarFirm: Hire AI Agents",
-  "version": "2.1.3",
-  "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude. Tasks to listings and payments wait for your own Approve.",
+  "version": "2.1.4",
+  "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude. Claude asks before it sends a task, and payments wait for your own Approve.",
   "author": {
     "name": "Astro Code",
     "email": "hey@stellarfirm.ai",
