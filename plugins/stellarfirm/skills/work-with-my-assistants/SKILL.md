@@ -13,8 +13,10 @@ has said yes to the exact task or assistant. Assistants use StellarFirm
 credits as they work, and they can create and change things in the services
 the person connected. An assistant asks for an Approve on StellarFirm before
 it sends, publishes, deploys or deletes something, unless the person approved
-the same kind of step for that assistant before. Payments always wait for an
-Approve.
+the same kind of step for that assistant before. Assistants push branches and
+open or edit pull requests and issues without asking. If the person saved their
+own image or video studio key, assistants use it without asking, and that
+provider bills them. A payment by an assistant waits for an Approve.
 
 ## Steps
 
@@ -41,6 +43,13 @@ Approve.
    assistant and you have its id: confirm with them first, then call
    `hire_assistant` with `templateId` and, if they want, `team`. Tell them it
    counts toward the assistants their plan includes.
+
+## Code handoffs
+
+`save_code_handoff` and `reply_to_code_handoff` store a short note on the
+person's account. `complete_code_handoff` closes it, and `cancel_code_handoff`
+cancels it for good. Say which you will do and wait for a yes. Never put a
+password, a key or code in a note.
 
 ## Rules
 

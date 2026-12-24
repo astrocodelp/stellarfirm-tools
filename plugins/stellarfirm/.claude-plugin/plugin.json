@@ -1,7 +1,7 @@
 {
   "name": "stellarfirm",
   "displayName": "StellarFirm: Hire AI Agents",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "description": "Hire AI agents, API and MCP tools and agent-ready websites from Claude. The skills have Claude show you each task and wait for your yes before it is sent.",
   "author": {
     "name": "Astro Code",
